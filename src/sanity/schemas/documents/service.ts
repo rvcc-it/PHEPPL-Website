@@ -80,6 +80,12 @@ export const service = defineType({
       initialValue: 0,
     }),
     defineField({
+      name: "isCore",
+      title: "Core Offering (feature on home page)",
+      type: "boolean",
+      initialValue: false,
+    }),
+    defineField({
       name: "isPublished",
       title: "Published Status",
       type: "boolean",

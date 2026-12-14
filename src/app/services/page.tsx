@@ -16,7 +16,7 @@ import { getServices } from "@/sanity/lib/data";
 export const metadata: Metadata = {
   title: "Engineering Services | Paanayil Heavy Engineering Projects Pvt. Ltd.",
   description:
-    "Explore PHEPPL's heavy engineering services: structural steel fabrication, industrial plant construction, process piping, turnkey EPC, equipment erection, and plant maintenance.",
+    "Explore PHEPPL's core offerings: heavy structural steel fabrication, pre-engineered buildings (PEB), space frame structures and structural engineering & erection, plus industrial plant, piping, EPC and maintenance capabilities.",
 };
 
 export const revalidate = 60;
@@ -49,9 +49,20 @@ export default async function ServicesPage() {
       <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 space-y-16">
         {services.map((service, index) => {
           const isEven = index % 2 === 1;
+          const firstOther = !service.isCore && index > 0 && services[index - 1].isCore;
           return (
+            <React.Fragment key={service._id}>
+            {firstOther && (
+              <div className="pt-8 border-t border-line">
+                <h2 className="text-2xl sm:text-3xl font-black font-heading text-heading uppercase tracking-tight">
+                  Additional Capabilities
+                </h2>
+                <p className="text-sm text-body mt-2">
+                  Supporting engineering, plant and project delivery services.
+                </p>
+              </div>
+            )}
             <div
-              key={service._id}
               id={service.slug}
               className="glass-card rounded-2xl border border-line overflow-hidden p-6 sm:p-8 lg:p-10 transition-all duration-300 hover:border-[#20A84A]/40"
             >
@@ -144,6 +155,7 @@ export default async function ServicesPage() {
                 </div>
               </div>
             </div>
+            </React.Fragment>
           );
         })}
       </section>

@@ -45,7 +45,8 @@ export const servicesQuery = groq`*[_type == "service" && isPublished == true] |
   "imageUrl": mainImage.asset->url,
   capabilities,
   methodology,
-  order
+  order,
+  isCore
 }`;
 
 export const serviceBySlugQuery = groq`*[_type == "service" && slug.current == $slug && isPublished == true][0]{

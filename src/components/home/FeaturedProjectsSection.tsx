@@ -13,13 +13,7 @@ interface FeaturedProjectsSectionProps {
 export function FeaturedProjectsSection({ projects }: FeaturedProjectsSectionProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
 
-  const categories = [
-    "All",
-    "Heavy Structural Fabrication",
-    "Industrial Plant & Piping",
-    "Infrastructure & Civil",
-    "Turnkey EPC Engineering",
-  ];
+  const categories = ["All", ...Array.from(new Set(projects.map((p) => p.category)))];
 
   const filteredProjects =
     selectedCategory === "All"

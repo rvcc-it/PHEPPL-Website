@@ -95,8 +95,8 @@ export default async function AboutPage() {
             <div className="relative rounded-2xl overflow-hidden border border-line shadow-2xl">
               <div className="relative aspect-[4/3] w-full">
                 <Image
-                  src="/images/about/paanayil-heavy.webp"
-                  alt="Paanayil Heavy Engineering Projects Official Logo and Identity"
+                  src="/images/portfolio/art-of-living-7.webp"
+                  alt="Art of Living, Bangalore – civil and structural steel works by PHEPPL"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"

@@ -23,36 +23,10 @@ const navLinks = [
     name: "Services",
     href: "/services",
     dropdown: [
-      {
-        title: "Heavy Structural Steel Fabrication",
-        href: "/services/heavy-structural-steel-fabrication",
-        desc: "Custom trusses, built-up girders & pipe racks",
-      },
-      {
-        title: "Industrial Plant & Process Piping",
-        href: "/services/industrial-plant-construction-piping",
-        desc: "High-pressure alloy piping & equipment hookups",
-      },
-      {
-        title: "Infrastructure & Heavy Civil",
-        href: "/services/infrastructure-heavy-civil-engineering",
-        desc: "Heavy foundations, substations & bridge works",
-      },
-      {
-        title: "Turnkey EPC Project Execution",
-        href: "/services/turnkey-epc-project-execution",
-        desc: "Integrated design, procurement & site delivery",
-      },
-      {
-        title: "Equipment Erection & Heavy Rigging",
-        href: "/services/equipment-erection-heavy-machinery",
-        desc: "Tandem crane lifting & precision shaft alignment",
-      },
-      {
-        title: "Maintenance & Plant Shutdowns",
-        href: "/services/industrial-plant-maintenance-shutdowns",
-        desc: "24/7 fast-track turnaround & structural retrofits",
-      },
+      { title: "Heavy Structural Steel Fabrication", href: "/services/heavy-structural-steel-fabrication", desc: "Industrial structures, columns, girders & trusses" },
+      { title: "Pre-Engineered Buildings (PEB)", href: "/services/pre-engineered-buildings-peb", desc: "Warehouses, factories & industrial sheds" },
+      { title: "Space Frame Structures", href: "/services/space-frame-structures", desc: "Large-span structures for commercial & industrial use" },
+      { title: "Structural Engineering & Erection", href: "/services/structural-engineering-erection", desc: "Engineering, detailing, fabrication & site execution" },
     ],
   },
   { name: "Projects", href: "/projects" },
@@ -201,7 +175,7 @@ export function Navbar() {
                             href="/services"
                             className="text-xs font-semibold text-[#20A84A] hover:underline flex items-center justify-between"
                           >
-                            <span>View All 6 Services</span>
+                            <span>View All Services</span>
                             <ArrowRight className="w-3.5 h-3.5" />
                           </Link>
                         </div>

@@ -104,46 +104,37 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/services/industrial-plant-construction-piping"
+                  href="/services/pre-engineered-buildings-peb"
                   className="hover:text-[#20A84A] transition-colors flex items-center justify-between group"
                 >
-                  <span>Industrial Plant Construction & Piping</span>
+                  <span>Pre-Engineered Buildings (PEB)</span>
                   <ArrowUpRight className="w-3.5 h-3.5 text-muted group-hover:text-[#20A84A] transition-colors" />
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/services/infrastructure-heavy-civil-engineering"
+                  href="/services/space-frame-structures"
                   className="hover:text-[#20A84A] transition-colors flex items-center justify-between group"
                 >
-                  <span>Infrastructure & Civil Engineering</span>
+                  <span>Space Frame Structures</span>
                   <ArrowUpRight className="w-3.5 h-3.5 text-muted group-hover:text-[#20A84A] transition-colors" />
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/services/turnkey-epc-project-execution"
+                  href="/services/structural-engineering-erection"
                   className="hover:text-[#20A84A] transition-colors flex items-center justify-between group"
                 >
-                  <span>Turnkey EPC Project Execution</span>
+                  <span>Structural Engineering & Erection</span>
                   <ArrowUpRight className="w-3.5 h-3.5 text-muted group-hover:text-[#20A84A] transition-colors" />
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/services/equipment-erection-heavy-machinery"
+                  href="/services"
                   className="hover:text-[#20A84A] transition-colors flex items-center justify-between group"
                 >
-                  <span>Equipment Erection & Heavy Rigging</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 text-muted group-hover:text-[#20A84A] transition-colors" />
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/services/industrial-plant-maintenance-shutdowns"
-                  className="hover:text-[#20A84A] transition-colors flex items-center justify-between group"
-                >
-                  <span>Maintenance & Plant Shutdowns</span>
+                  <span>All Engineering Services</span>
                   <ArrowUpRight className="w-3.5 h-3.5 text-muted group-hover:text-[#20A84A] transition-colors" />
                 </Link>
               </li>

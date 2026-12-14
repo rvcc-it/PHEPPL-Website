@@ -24,7 +24,7 @@ export function CompanyIntroSection({ data }: CompanyIntroSectionProps) {
               <div className="relative aspect-[4/3] w-full">
                 <Image
                   src={data.imageUrl || "/images/about/paanayil-heavy.webp"}
-                  alt="PHEPPL Heavy Engineering Facilities and Fabrication Yard"
+                  alt="Art of Living, Bangalore – civil and structural steel works by PHEPPL"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -108,7 +108,7 @@ export function CompanyIntroSection({ data }: CompanyIntroSectionProps) {
             <div className="pt-4">
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-surface hover:bg-[#20A84A] text-white font-bold text-xs uppercase tracking-wider rounded-md border border-line hover:border-transparent transition-all shadow-lg active:scale-95 group"
+                className="inline-flex items-center gap-2 px-6 py-3.5 bg-surface hover:bg-[#20A84A] text-heading hover:text-white font-bold text-xs uppercase tracking-wider rounded-md border border-line hover:border-transparent transition-all shadow-lg active:scale-95 group"
               >
                 <span>Learn More About PHEPPL</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />

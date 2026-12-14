@@ -11,6 +11,11 @@ interface ServicesSectionProps {
 }
 
 export function ServicesSection({ services }: ServicesSectionProps) {
+  // Core offerings get top billing; fall back to the first four if none are flagged.
+  const flagged = services.filter((s) => s.isCore);
+  const coreServices = flagged.length > 0 ? flagged : services.slice(0, 4);
+  const otherServices = services.filter((s) => !coreServices.includes(s));
+
   return (
     <section className="py-20 lg:py-28 bg-page relative overflow-hidden">
       {/* Background radial accent */}
@@ -25,8 +30,12 @@ export function ServicesSection({ services }: ServicesSectionProps) {
               OUR CAPABILITIES
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black font-heading text-heading uppercase tracking-tight">
-              Engineering Solutions That Deliver.
+              Our Core Offerings.
             </h2>
+            <p className="text-sm sm:text-base text-body max-w-xl">
+              Structural steel fabrication, pre-engineered buildings, space frames and
+              structural engineering &amp; erection, delivered by one accountable team.
+            </p>
           </div>
 
           <div>
@@ -41,8 +50,8 @@ export function ServicesSection({ services }: ServicesSectionProps) {
         </div>
 
         {/* Services Grid (3 columns on desktop) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {services.map((service, index) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {coreServices.map((service, index) => (
             <div
               key={service._id}
               className="group rounded-2xl bg-panel/30 border border-line hover:border-[#20A84A]/50 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-[#20A84A]/10"
@@ -112,8 +121,30 @@ export function ServicesSection({ services }: ServicesSectionProps) {
             </div>
           ))}
         </div>
+
+        {/* Additional capabilities */}
+        {otherServices.length > 0 && (
+          <div className="mt-14 pt-8 border-t border-line">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-muted mb-5">
+              Additional Engineering Capabilities
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {otherServices.map((service) => (
+                <Link
+                  key={service._id}
+                  href={`/services/${service.slug}`}
+                  className="group flex items-center justify-between gap-3 px-4 py-3 rounded-lg bg-surface border border-line hover:border-[#20A84A]/50 transition-colors"
+                >
+                  <span className="text-sm font-semibold text-body group-hover:text-heading">
+                    {service.title}
+                  </span>
+                  <ArrowRight className="w-4 h-4 text-muted group-hover:text-[#20A84A] transition-all group-hover:translate-x-1 shrink-0" />
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );
 }
-

@@ -93,19 +93,19 @@ export function HeroSection({ data }: HeroSectionProps) {
 
             <div className="space-y-1">
               <div className="text-2xl sm:text-3xl font-black font-heading text-heading">
-                45<span className="text-[#20A84A]">+</span>
+                1,488<span className="text-[#20A84A]"> MT</span>
               </div>
               <div className="text-xs uppercase tracking-wider text-muted font-medium">
-                Completed Contracts
+                Space Frame for BHEL
               </div>
             </div>
 
             <div className="space-y-1">
               <div className="text-2xl sm:text-3xl font-black font-heading text-heading">
-                18k<span className="text-[#20A84A]"> MT</span>
+                150–200<span className="text-[#20A84A]"> MT</span>
               </div>
               <div className="text-xs uppercase tracking-wider text-muted font-medium">
-                Annual Steel Capacity
+                Monthly Fabrication Capacity
               </div>
             </div>
 
