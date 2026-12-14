@@ -965,7 +965,7 @@ export const fallbackCertifications: CertificationData[] = [
     scope: "Registered with Ministry of Micro, Small and Medium Enterprises, Govt. of India",
     issuingBody: "Government of India",
     code: "UDYAM-TN-03-MSME",
-    badgeUrl: "/images/about/paanayil-heavy.webp",
+    badgeUrl: "/images/certificates/msme.svg",
   },
 ];
 
