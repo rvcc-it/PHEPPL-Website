@@ -121,8 +121,8 @@ export default async function QuotePage({ searchParams }: QuotePageProps) {
               <div className="pt-2 space-y-1.5 text-xs text-body">
                 <div className="flex items-center gap-2">
                   <Phone className="w-3.5 h-3.5 text-[#20A84A]" />
-                  <a href="tel:+914222980000" className="hover:text-heading font-mono">
-                    +91 422 298 0000 (India)
+                  <a href="tel:+919345906979" className="hover:text-heading font-mono">
+                    +91 93459 06979 (India)
                   </a>
                 </div>
                 <div className="flex items-center gap-2">
@@ -133,8 +133,8 @@ export default async function QuotePage({ searchParams }: QuotePageProps) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Mail className="w-3.5 h-3.5 text-[#20A84A]" />
-                  <a href="mailto:tenders@pheppl.com" className="hover:text-heading">
-                    tenders@pheppl.com
+                  <a href="mailto:info@paanayil.com" className="hover:text-heading">
+                    info@paanayil.com
                   </a>
                 </div>
               </div>

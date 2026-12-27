@@ -71,7 +71,7 @@ export default async function AboutPage() {
                 As a sister concern of <strong>Riyadh Villas Contracting Est. (RVCC)</strong>, established in 2006 in Riyadh, Kingdom of Saudi Arabia, PHEPPL leverages decades of combined expertise delivering mission-critical infrastructure for the Middle East’s leading power, oil and gas, and governmental clients including Saudi Aramco, Saudi Electricity Company (SECO), and GCCIA.
               </p>
               <p>
-                From our dedicated 120,000 sq.ft heavy fabrication yard in Sulur, Coimbatore, our engineers, certified AWS welding inspectors, and project directors execute demanding structural packages conforming to international AISC, ASME, and Indian Standard (IS) specifications.
+                From our dedicated 120,000 sq.ft heavy fabrication yard in Kaniyur, Coimbatore, our engineers, certified AWS welding inspectors, and project directors execute demanding structural packages conforming to international AISC, ASME, and Indian Standard (IS) specifications.
               </p>
             </div>
 
@@ -91,20 +91,35 @@ export default async function AboutPage() {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
-            <div className="relative rounded-2xl overflow-hidden border border-line shadow-2xl">
-              <div className="relative aspect-[4/3] w-full">
-                <Image
-                  src="/images/portfolio/art-of-living-7.webp"
-                  alt="Art of Living, Bangalore – civil and structural steel works by PHEPPL"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover"
-                />
-              </div>
-              <div className="absolute inset-0 bg-gradient-to-t from-[#061B2C] via-transparent to-transparent opacity-50" />
+          <figure className="lg:col-span-6 rounded-2xl overflow-hidden border border-line bg-panel shadow-2xl">
+            <div className="relative aspect-[17/10] w-full">
+              <Image
+                src="/images/projects/bhel-space-frame-cover.webp"
+                alt="Coal handling unit space frame for BHEL at Udankudi, Tamil Nadu"
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover"
+              />
             </div>
-          </div>
+            <figcaption className="flex flex-wrap items-center justify-between gap-4 p-5 border-t border-line">
+              <div className="space-y-1">
+                <div className="text-[11px] font-bold uppercase tracking-widest text-[#20A84A]">
+                  Featured Project · BHEL
+                </div>
+                <div className="text-sm sm:text-base font-bold font-heading text-heading">
+                  Coal Handling Unit Space Frame, Udankudi
+                </div>
+                <div className="text-xs text-muted">1,488 MT structural steel · Tamil Nadu, India</div>
+              </div>
+              <Link
+                href="/projects/bhel-coal-handling-space-frame-udankudi"
+                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-body hover:text-[#20A84A] transition-colors"
+              >
+                <span>View Project</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </figcaption>
+          </figure>
         </div>
       </section>
 

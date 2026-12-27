@@ -13,6 +13,8 @@ export const metadata: Metadata = {
     "Meet the executive leadership and board of management driving PHEPPL's heavy engineering, EPC, and infrastructure execution excellence across India and Saudi Arabia.",
 };
 
+
+
 export const revalidate = 60;
 
 // Local portraits live in /public; show a neutral placeholder until the file is added.

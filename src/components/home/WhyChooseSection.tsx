@@ -36,7 +36,7 @@ export function WhyChooseSection() {
       icon: Cpu,
       title: "State-of-the-Art Yard Infrastructure",
       description:
-        "120,000+ sq.ft fabrication yard in Sulur, Coimbatore, equipped with heavy 50T EOT gantry cranes, multi-torch CNC cutting beds, and climate-controlled blast and painting booths.",
+        "120,000+ sq.ft fabrication yard in Kaniyur, Coimbatore, equipped with heavy 50T EOT gantry cranes, multi-torch CNC cutting beds, and climate-controlled blast and painting booths.",
     },
     {
       icon: Clock,

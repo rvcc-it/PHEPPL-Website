@@ -18,7 +18,7 @@ import { getSiteSettings } from "@/sanity/lib/data";
 export const metadata: Metadata = {
   title: "Contact Us & Global Offices | Paanayil Heavy Engineering Projects Pvt. Ltd.",
   description:
-    "Contact PHEPPL corporate offices and fabrication works in Sulur, Coimbatore, India, or our international sister concern Riyadh Villas Contracting Est., Riyadh, Saudi Arabia.",
+    "Contact PHEPPL corporate offices and fabrication works in Kaniyur, Coimbatore, India, or our international sister concern Riyadh Villas Contracting Est., Riyadh, Saudi Arabia.",
 };
 
 export const revalidate = 60;
@@ -191,16 +191,23 @@ export default async function ContactPage() {
                   <MapPin className="w-4 h-4 text-[#20A84A]" />
                   Works Facility Geolocation
                 </span>
-                <span className="font-mono text-muted">11.0264° N, 77.1246° E</span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=430%2F1%20Sellpampayalam%20Road%2C%20Near%20Kaniyur%20Toll%20Gate%2C%20Kaniyur%20Post%2C%20Karumathampatti%2C%20Coimbatore%20-%20641659%2C%20Tamil%20Nadu%2C%20India"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#20A84A] hover:underline"
+                >
+                  Open in Google Maps
+                </a>
               </div>
               <div className="relative aspect-[21/9] w-full rounded-xl overflow-hidden bg-deep border border-line flex items-center justify-center p-4 text-center">
                 <div className="space-y-1">
                   <Building2 className="w-8 h-8 text-[#20A84A] mx-auto animate-pulse" />
                   <div className="text-xs font-bold text-heading">
-                    PHEPPL Sulur Heavy Works Yard
+                    PHEPPL Kaniyur Factory
                   </div>
                   <div className="text-[11px] text-muted">
-                    Coimbatore Heavy Industrial Corridor, Sulur - 641402, Tamil Nadu, India
+                    430/1 Sellpampayalam Road, Near Kaniyur Toll Gate, Kaniyur Post, Karumathampatti, Coimbatore - 641659, Tamil Nadu, India
                   </div>
                 </div>
               </div>

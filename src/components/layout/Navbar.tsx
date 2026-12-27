@@ -85,18 +85,18 @@ export function Navbar() {
               </div>
               <div className="flex items-center gap-6">
                 <a
-                  href="tel:+914222980000"
+                  href="tel:+919345906979"
                   className="flex items-center gap-1.5 hover:text-heading transition-colors"
                 >
                   <Phone className="w-3.5 h-3.5 text-[#20A84A]" />
-                  <span>India: +91 422 298 0000</span>
+                  <span>India: +91 93459 06979</span>
                 </a>
                 <a
-                  href="mailto:info@pheppl.com"
+                  href="mailto:info@paanayil.com"
                   className="flex items-center gap-1.5 hover:text-heading transition-colors"
                 >
                   <Mail className="w-3.5 h-3.5 text-[#20A84A]" />
-                  <span>info@pheppl.com</span>
+                  <span>info@paanayil.com</span>
                 </a>
               </div>
             </div>
@@ -306,7 +306,7 @@ export function Navbar() {
               <div className="space-y-2 text-xs text-muted">
                 <div className="flex items-center gap-2">
                   <Phone className="w-3.5 h-3.5 text-[#20A84A]" />
-                  <span>India: +91 422 298 0000</span>
+                  <span>India: +91 93459 06979</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Phone className="w-3.5 h-3.5 text-[#20A84A]" />
@@ -314,7 +314,7 @@ export function Navbar() {
                 </div>
                 <div className="flex items-center gap-2">
                   <Mail className="w-3.5 h-3.5 text-[#20A84A]" />
-                  <span>info@pheppl.com</span>
+                  <span>info@paanayil.com</span>
                 </div>
               </div>
 

@@ -77,7 +77,7 @@ export async function POST(req: NextRequest) {
   } catch (error) {
     console.error("Career application error:", error);
     return NextResponse.json(
-      { success: false, message: "Error submitting application. Please email your CV to careers@pheppl.com." },
+      { success: false, message: "Error submitting application. Please email your CV to info@paanayil.com." },
       { status: 500 }
     );
   }

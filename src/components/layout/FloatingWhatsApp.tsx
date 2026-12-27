@@ -7,7 +7,7 @@ interface FloatingWhatsAppProps {
   phoneNumber?: string;
 }
 
-export function FloatingWhatsApp({ phoneNumber = "919842212345" }: FloatingWhatsAppProps) {
+export function FloatingWhatsApp({ phoneNumber = "919345906979" }: FloatingWhatsAppProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   const cleanNumber = phoneNumber.replace(/[^0-9]/g, "");

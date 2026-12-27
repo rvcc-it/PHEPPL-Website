@@ -64,6 +64,7 @@ export interface ProjectData {
   status: "Completed" | "In Progress" | "Ongoing Contract";
   description: string;
   imageUrl: string;
+  renderingUrl?: string;
   galleryUrls?: string[];
   scope: string[];
   technicalDetails?: { label: string; value: string }[];
@@ -124,11 +125,11 @@ export interface ClientData {
 export const fallbackSiteSettings: SiteSettingsData = {
   companyName: "Paanayil Heavy Engineering Projects Private Limited (PHEPPL)",
   tagline: "Engineering Excellence. Building The Future.",
-  contactEmail: "info@pheppl.com",
-  contactPhoneIndia: "+91 422 298 0000",
+  contactEmail: "info@paanayil.com",
+  contactPhoneIndia: "+91 93459 06979",
   contactPhoneSaudi: "+966 11 234 5678",
-  whatsappNumber: "+919842212345",
-  addressIndia: "SF No. 342/1, Heavy Engineering Industrial Zone, Sulur, Coimbatore - 641402, Tamil Nadu, India",
+  whatsappNumber: "+919345906979",
+  addressIndia: "430/1 Sellpampayalam Road, Near Kaniyur Toll Gate, Kaniyur Post, Karumathampatti, Coimbatore - 641659, Tamil Nadu, India",
   addressSaudi: "Riyadh Villas Contracting Est., King Fahd Road, Al Olaya District, Riyadh, Kingdom of Saudi Arabia",
   socialLinks: {
     linkedin: "https://www.linkedin.com/company/pheppl",
@@ -157,7 +158,7 @@ export const fallbackAbout: AboutData = {
   vision: "To be recognized as a world-class heavy engineering and construction enterprise renowned for exceptional structural reliability, technological innovation, and sustainable engineering stewardship across global projects.",
   mission: "To deliver complex turnkey industrial infrastructure safely, on time, and to exacting international specifications through modern fabrication technologies, rigorous QA/QC compliance, and dedicated engineering leadership.",
   establishedYear: 2018,
-  imageUrl: "/images/portfolio/art-of-living-7.webp",
+  imageUrl: "/images/projects/bhel-space-frame-cover.webp",
   values: [
     {
       title: "Engineering Precision",
@@ -233,7 +234,7 @@ export const fallbackServices: ServiceData[] = [
     category: "Structural Steel & Fabrication",
     shortDescription: "Large-span structures for commercial and industrial applications.",
     fullDescription: "Space frames give large column-free spans for commercial and industrial applications. PHEPPL engineered, fabricated and erected a 1,488 MT space frame (137 m × 128 m × 38 m) for the Coal Handling Unit of the 2 × 668 MW Supercritical Thermal Power Plant at Udankudi, Tamil Nadu, for BHEL.",
-    imageUrl: "/images/projects/9.webp",
+    imageUrl: "/images/projects/bhel-space-frame-cover.webp",
     capabilities: [
       "Large-span roofing for commercial and industrial buildings",
       "Coal handling and covered storage structures",
@@ -378,8 +379,39 @@ export const fallbackServices: ServiceData[] = [
 
 export const fallbackProjects: ProjectData[] = [
   {
+    _id: "prj-1",
+    title: "Coal Handling Unit Space Frame – 2 × 668 MW Thermal Power Plant",
+    slug: "bhel-coal-handling-space-frame-udankudi",
+    client: "Bharat Heavy Electricals Limited (BHEL)",
+    location: "Udankudi, Tamil Nadu, India",
+    category: "Heavy Structural Steel & Space Frames",
+    year: "—",
+    status: "Completed",
+    description:
+      "Engineering, procurement, fabrication and erection of a 1,488 MT space frame structure (137 m × 128 m × 38 m) for the Coal Handling Unit of a 2 × 668 MW Supercritical Thermal Power Plant at Udankudi, Tamil Nadu.",
+    imageUrl: "/images/projects/bhel-space-frame-cover.webp",
+    galleryUrls: [
+      "/images/projects/bhel-space-frame-cover.webp",
+      "/images/portfolio/bhel-space-frame-1.webp",
+      "/images/portfolio/bhel-space-frame-2.webp",
+      "/images/portfolio/bhel-space-frame-3.webp",
+    ],
+    scope: [
+      "Engineering, fabrication and erection of the space frame structure",
+      "Pre-Engineered Building (PEB) erection and heavy structural steel works",
+      "Heavy crane lifting and precision on-site structural installation",
+      "Execution compliant with strict quality and safety standards",
+    ],
+    technicalDetails: [
+      { label: "Total Steel Weight", value: "1,488 MT" },
+      { label: "Structure Size", value: "137 m × 128 m × 38 m" },
+      { label: "Plant", value: "2 × 668 MW Supercritical Thermal Power Plant" },
+    ],
+    isFeatured: true,
+  },
+  {
     _id: "prj-6",
-    title: "Art of Living – Civil & Structural Steel Works (67.5 m Span)",
+    title: "Dhyan Mandir, Art of Living (67.5 m Span)",
     slug: "art-of-living-civil-structural-steel-works",
     client: "Sri Sri Ravi Shankar Art of Living (SSRPL)",
     location: "Bangalore, Karnataka, India",
@@ -387,15 +419,15 @@ export const fallbackProjects: ProjectData[] = [
     year: "—",
     status: "Completed",
     description:
-      "Heavy civil foundation, formwork, dense structural steel reinforcement and 67.5 m span structural steel works for the SSRPL project, from deep-excavation reinforcement cages and structural columns to controlled site safety and accurate bar placement.",
-    imageUrl: "/images/portfolio/art-of-living-7.webp",
+      "Dhyan Mandir at the Art of Living, Bangalore: heavy civil foundation, formwork, dense structural steel reinforcement and 67.5 m span structural steel works for the SSRPL project, from deep-excavation reinforcement cages and structural columns to controlled site safety and accurate bar placement.",
+    imageUrl: "/images/portfolio/dhyan-mandir-art-of-living.webp",
     galleryUrls: [
-      "/images/portfolio/art-of-living-7.webp",
-      "/images/portfolio/art-of-living-6.webp",
-      "/images/portfolio/art-of-living-2.webp",
+      "/images/portfolio/dhyan-mandir-art-of-living.webp",
       "/images/portfolio/art-of-living-3.webp",
+      "/images/portfolio/art-of-living-2.webp",
       "/images/portfolio/art-of-living-4.webp",
     ],
+    renderingUrl: "/images/portfolio/dhyan-mandir-rendering.webp",
     scope: [
       "Heavy civil foundation and formwork",
       "Dense structural steel reinforcement and column cages",
@@ -424,36 +456,6 @@ export const fallbackProjects: ProjectData[] = [
       "Multi-storey civil construction and structural framing",
       "Exterior finishing",
       "Outdoor landscaping",
-    ],
-    isFeatured: true,
-  },
-  {
-    _id: "prj-1",
-    title: "Coal Handling Unit Space Frame – 2 × 668 MW Thermal Power Plant",
-    slug: "bhel-coal-handling-space-frame-udankudi",
-    client: "Bharat Heavy Electricals Limited (BHEL)",
-    location: "Udankudi, Tamil Nadu, India",
-    category: "Heavy Structural Steel & Space Frames",
-    year: "—",
-    status: "Completed",
-    description:
-      "Engineering, procurement, fabrication and erection of a 1,488 MT space frame structure (137 m × 128 m × 38 m) for the Coal Handling Unit of a 2 × 668 MW Supercritical Thermal Power Plant at Udankudi, Tamil Nadu.",
-    imageUrl: "/images/projects/9.webp",
-    galleryUrls: [
-      "/images/portfolio/bhel-space-frame-1.webp",
-      "/images/portfolio/bhel-space-frame-2.webp",
-      "/images/portfolio/bhel-space-frame-3.webp",
-    ],
-    scope: [
-      "Engineering, fabrication and erection of the space frame structure",
-      "Pre-Engineered Building (PEB) erection and heavy structural steel works",
-      "Heavy crane lifting and precision on-site structural installation",
-      "Execution compliant with strict quality and safety standards",
-    ],
-    technicalDetails: [
-      { label: "Total Steel Weight", value: "1,488 MT" },
-      { label: "Structure Size", value: "137 m × 128 m × 38 m" },
-      { label: "Plant", value: "2 × 668 MW Supercritical Thermal Power Plant" },
     ],
     isFeatured: true,
   },
@@ -999,9 +1001,9 @@ export const fallbackManagement: ManagementData[] = [
 export const fallbackInfrastructure: InfrastructureData[] = [
   {
     _id: "infra-1",
-    title: "Sulur Heavy Fabrication Works Yard",
+    title: "Kaniyur Heavy Fabrication Works",
     category: "Fabrication Yard",
-    location: "Sulur Industrial Corridor, Coimbatore, Tamil Nadu",
+    location: "Kaniyur, Karumathampatti, Coimbatore, Tamil Nadu",
     capacity: "18,000 MT Annual Fabrication Capacity",
     description: "Covering over 120,000 sq.ft of covered heavy fabrication bays with 12-meter hook heights, equipped with heavy electric overhead traveling (EOT) gantry cranes and dedicated multi-torch CNC profile cutting machines.",
     imageUrl: "/images/services/service_steel_works_metal_1778184492685.webp",
@@ -1016,7 +1018,7 @@ export const fallbackInfrastructure: InfrastructureData[] = [
     _id: "infra-2",
     title: "Automated Surface Treatment & Coating Facility",
     category: "Surface Treatment & Blasting",
-    location: "Sulur Works Yard, Coimbatore",
+    location: "Kaniyur Works Yard, Coimbatore",
     capacity: "2,500 m² Daily Surface Treatment Throughput",
     description: "Enclosed environmental-controlled grit blasting chambers and temperature-monitored paint booths capable of delivering SA 2.5 and SA 3.0 surface cleanliness alongside multi-coat epoxy, polyurethane, and intumescent fireproofing finishes.",
     imageUrl: "/images/services/civil.webp",

@@ -88,7 +88,7 @@ export async function POST(req: NextRequest) {
           },
           body: JSON.stringify({
             from: "PHEPPL Inquiries <tenders@pheppl.com>",
-            to: [process.env.CONTACT_NOTIFICATION_EMAIL || "info@pheppl.com"],
+            to: [process.env.CONTACT_NOTIFICATION_EMAIL || "info@paanayil.com"],
             subject: `[New Tender Enquiry: ${enquiryId}] ${data.projectName} - ${data.company}`,
             html: `
               <h2>New Project Quote Request</h2>
@@ -119,7 +119,7 @@ export async function POST(req: NextRequest) {
   } catch (error) {
     console.error("Error processing quote request:", error);
     return NextResponse.json(
-      { success: false, message: "An unexpected error occurred while processing your request. Please try again or contact us directly at info@pheppl.com." },
+      { success: false, message: "An unexpected error occurred while processing your request. Please try again or contact us directly at info@paanayil.com." },
       { status: 500 }
     );
   }

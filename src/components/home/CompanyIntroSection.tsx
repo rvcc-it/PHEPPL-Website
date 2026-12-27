@@ -10,7 +10,13 @@ interface CompanyIntroSectionProps {
   data: AboutData;
 }
 
+const COVER_IMAGE = "/images/projects/bhel-space-frame-cover.webp";
+
 export function CompanyIntroSection({ data }: CompanyIntroSectionProps) {
+  const imageSrc = data.imageUrl || COVER_IMAGE;
+  // The caption describes the cover photo only, not a replacement set in the CMS.
+  const isCover = imageSrc === COVER_IMAGE;
+
   return (
     <section className="py-20 lg:py-28 bg-panel/25 relative overflow-hidden border-t border-line">
       {/* Background technical accents */}
@@ -18,44 +24,52 @@ export function CompanyIntroSection({ data }: CompanyIntroSectionProps) {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Left Column: Authentic Project / Facility Imagery & Floating Badge */}
-          <div className="lg:col-span-6 relative">
-            <div className="relative rounded-2xl overflow-hidden border border-line shadow-2xl group">
-              <div className="relative aspect-[4/3] w-full">
+          {/* Left Column: Project photograph and certification strip */}
+          <div className="lg:col-span-6 space-y-4">
+            <figure className="rounded-2xl overflow-hidden border border-line bg-panel shadow-2xl group">
+              <div className="relative aspect-[17/10] w-full overflow-hidden">
                 <Image
-                  src={data.imageUrl || "/images/about/paanayil-heavy.webp"}
-                  alt="Art of Living, Bangalore – civil and structural steel works by PHEPPL"
+                  src={imageSrc}
+                  alt={isCover ? "Coal handling unit space frame for BHEL at Udankudi, Tamil Nadu" : "PHEPPL engineering works"}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
-
-              {/* Gradient overlay for depth */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#061B2C] via-transparent to-transparent opacity-60" />
-
-              {/* Corner industrial bracket accents */}
-              <div className="absolute top-4 left-4 w-6 h-6 border-t-2 border-l-2 border-[#20A84A]" />
-              <div className="absolute bottom-4 right-4 w-6 h-6 border-b-2 border-r-2 border-[#20A84A]" />
-            </div>
-
-            {/* Floating Experience & Certification Element */}
-            <div className="sm:absolute -bottom-8 -right-6 mt-4 sm:mt-0 bg-page border border-[#20A84A]/30 rounded-xl p-5 shadow-2xl backdrop-blur-xl max-w-xs">
-              <div className="flex items-start gap-3.5">
-                <div className="flex items-center justify-center w-11 h-11 rounded-lg bg-[#20A84A]/10 text-[#20A84A] flex-shrink-0 border border-[#20A84A]/20">
-                  <Shield className="w-6 h-6" />
-                </div>
-                <div>
-                  <div className="text-xl font-black font-heading text-heading">
-                    ISO CERTIFIED
+              {isCover && (
+                <figcaption className="flex flex-wrap items-center justify-between gap-4 p-5 border-t border-line">
+                  <div className="space-y-1">
+                    <div className="text-[11px] font-bold uppercase tracking-widest text-[#20A84A]">
+                      Featured Project · BHEL
+                    </div>
+                    <div className="text-sm sm:text-base font-bold font-heading text-heading">
+                      Coal Handling Unit Space Frame, Udankudi
+                    </div>
+                    <div className="text-xs text-muted">1,488 MT structural steel · Tamil Nadu, India</div>
                   </div>
-                  <div className="text-xs text-[#20A84A] font-semibold mt-0.5">
-                    9001:2015 • 14001:2015 • 45001:2015
-                  </div>
-                  <p className="text-[11px] text-muted mt-1">
-                    Registered with MSME Development Board of India
-                  </p>
+                  <Link
+                    href="/projects/bhel-coal-handling-space-frame-udankudi"
+                    className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-body hover:text-[#20A84A] transition-colors"
+                  >
+                    <span>View Project</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </figcaption>
+              )}
+            </figure>
+
+            <div className="flex items-center gap-4 rounded-xl border border-[#20A84A]/30 bg-page p-5 shadow-lg">
+              <div className="flex items-center justify-center w-11 h-11 rounded-lg bg-[#20A84A]/10 text-[#20A84A] flex-shrink-0 border border-[#20A84A]/20">
+                <Shield className="w-6 h-6" />
+              </div>
+              <div>
+                <div className="text-base font-black font-heading text-heading">ISO CERTIFIED</div>
+                <div className="text-xs text-[#20A84A] font-semibold mt-0.5">
+                  9001:2015 • 14001:2015 • 45001:2015
                 </div>
+                <p className="text-[11px] text-muted mt-1">
+                  Registered with MSME Development Board of India
+                </p>
               </div>
             </div>
           </div>

@@ -203,11 +203,11 @@ export function Footer() {
                 <span>India HQ & Works:</span>
               </div>
               <p className="text-muted pl-5 leading-relaxed">
-                SF No. 342/1, Heavy Industrial Zone, Sulur, Coimbatore - 641402, Tamil Nadu, India.
+                430/1 Sellpampayalam Road, Near Kaniyur Toll Gate, Kaniyur Post, Karumathampatti, Coimbatore - 641659, Tamil Nadu, India.
               </p>
               <div className="pl-5 text-body">
-                <a href="tel:+914222980000" className="hover:text-[#20A84A] transition-colors">
-                  +91 422 298 0000
+                <a href="tel:+919345906979" className="hover:text-[#20A84A] transition-colors">
+                  +91 93459 06979
                 </a>
               </div>
             </div>
@@ -231,11 +231,11 @@ export function Footer() {
             {/* Direct Email */}
             <div className="pt-2 border-t border-line text-xs">
               <a
-                href="mailto:info@pheppl.com"
+                href="mailto:info@paanayil.com"
                 className="flex items-center gap-2 text-body hover:text-[#20A84A] transition-colors"
               >
                 <Mail className="w-3.5 h-3.5 text-[#20A84A]" />
-                <span>info@pheppl.com</span>
+                <span>info@paanayil.com</span>
               </a>
             </div>
           </div>

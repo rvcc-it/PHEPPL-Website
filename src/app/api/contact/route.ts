@@ -39,7 +39,7 @@ export async function POST(req: NextRequest) {
           },
           body: JSON.stringify({
             from: "PHEPPL Corporate Portal <contact@pheppl.com>",
-            to: [process.env.CONTACT_NOTIFICATION_EMAIL || "info@pheppl.com"],
+            to: [process.env.CONTACT_NOTIFICATION_EMAIL || "info@paanayil.com"],
             subject: `[Corporate Inquiry: ${ticketId}] ${data.subject}`,
             html: `
               <h3>New Corporate Inquiry</h3>
@@ -66,7 +66,7 @@ export async function POST(req: NextRequest) {
   } catch (error) {
     console.error("Error handling contact form:", error);
     return NextResponse.json(
-      { success: false, message: "Failed to send message. Please reach us at info@pheppl.com." },
+      { success: false, message: "Failed to send message. Please reach us at info@paanayil.com." },
       { status: 500 }
     );
   }

@@ -95,7 +95,7 @@ export function QuoteForm({ initialService = "" }: QuoteFormProps) {
       console.error(err);
       setSubmitResult({
         success: false,
-        message: "Network error occurred. Please try again or reach us at info@pheppl.com.",
+        message: "Network error occurred. Please try again or reach us at info@paanayil.com.",
       });
     } finally {
       setIsSubmitting(false);

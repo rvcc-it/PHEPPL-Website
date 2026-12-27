@@ -29,7 +29,7 @@ export const infrastructure = defineType({
       name: "location",
       title: "Location / Deployment",
       type: "string",
-      initialValue: "Sulur Yard, Coimbatore / Regional Sites",
+      initialValue: "Kaniyur Yard, Coimbatore / Regional Sites",
     }),
     defineField({
       name: "capacity",

@@ -131,6 +131,27 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
               </p>
             </div>
 
+            {/* Architectural Rendering */}
+            {project.renderingUrl && (
+              <figure className="space-y-3 pt-4 border-t border-line">
+                <h3 className="text-xl font-bold font-heading text-heading uppercase">
+                  Architectural Rendering
+                </h3>
+                <div className="relative aspect-[14/5] rounded-xl overflow-hidden border border-line">
+                  <Image
+                    src={project.renderingUrl}
+                    alt={`${project.title} - aerial architectural rendering`}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 65vw"
+                    className="object-cover"
+                  />
+                </div>
+                <figcaption className="text-xs text-muted">
+                  Artist&apos;s impression: aerial view of the building with landscaped roof and forecourt.
+                </figcaption>
+              </figure>
+            )}
+
             {/* Scope of Work */}
             {project.scope && project.scope.length > 0 && (
               <div className="space-y-4 pt-4 border-t border-line">

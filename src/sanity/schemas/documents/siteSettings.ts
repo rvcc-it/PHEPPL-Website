@@ -28,13 +28,13 @@ export const siteSettings = defineType({
       name: "contactEmail",
       title: "Contact Email",
       type: "string",
-      initialValue: "info@pheppl.com",
+      initialValue: "info@paanayil.com",
     }),
     defineField({
       name: "contactPhoneIndia",
       title: "Phone (India HQ)",
       type: "string",
-      initialValue: "+91 422 298 0000",
+      initialValue: "+91 93459 06979",
     }),
     defineField({
       name: "contactPhoneSaudi",
@@ -53,7 +53,7 @@ export const siteSettings = defineType({
       title: "India Corporate Office & Works",
       type: "text",
       rows: 3,
-      initialValue: "SF No. 342/1, Heavy Industrial Zone, Sulur, Coimbatore - 641402, Tamil Nadu, India",
+      initialValue: "430/1 Sellpampayalam Road, Near Kaniyur Toll Gate, Kaniyur Post, Karumathampatti, Coimbatore - 641659, Tamil Nadu, India",
     }),
     defineField({
       name: "addressSaudi",

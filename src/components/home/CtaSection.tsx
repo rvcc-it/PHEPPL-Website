@@ -58,7 +58,7 @@ export function CtaSection() {
         <div className="pt-8 border-t border-line flex flex-wrap items-center justify-center gap-6 sm:gap-12 text-xs text-body font-medium">
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#20A84A]" />
-            <span>India HQ: +91 422 298 0000</span>
+            <span>India HQ: +91 93459 06979</span>
           </div>
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#20A84A]" />
@@ -66,7 +66,7 @@ export function CtaSection() {
           </div>
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#20A84A]" />
-            <span>Tender Desk: info@pheppl.com</span>
+            <span>Tender Desk: info@paanayil.com</span>
           </div>
         </div>
       </div>

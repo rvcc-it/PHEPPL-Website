@@ -17,7 +17,7 @@ import { getInfrastructure } from "@/sanity/lib/data";
 export const metadata: Metadata = {
   title: "Infrastructure & Fleet | Paanayil Heavy Engineering Projects Pvt. Ltd.",
   description:
-    "Explore PHEPPL's 120,000 sq.ft heavy structural fabrication yard in Sulur, Coimbatore, automated CNC machinery, 50T-150T crane fleet, and accredited testing laboratories.",
+    "Explore PHEPPL's 120,000 sq.ft heavy structural fabrication yard in Kaniyur, Coimbatore, automated CNC machinery, 50T-150T crane fleet, and accredited testing laboratories.",
 };
 
 export const revalidate = 60;
