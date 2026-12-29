@@ -411,7 +411,7 @@ export const fallbackProjects: ProjectData[] = [
   },
   {
     _id: "prj-6",
-    title: "Dhyan Mandir, Art of Living (67.5 m Span)",
+    title: "Dhyan Mandir, Art of Living International Centre (67.5 m Span)",
     slug: "art-of-living-civil-structural-steel-works",
     client: "Sri Sri Ravi Shankar Art of Living (SSRPL)",
     location: "Bangalore, Karnataka, India",
@@ -419,7 +419,7 @@ export const fallbackProjects: ProjectData[] = [
     year: "—",
     status: "Completed",
     description:
-      "Dhyan Mandir at the Art of Living, Bangalore: heavy civil foundation, formwork, dense structural steel reinforcement and 67.5 m span structural steel works for the SSRPL project, from deep-excavation reinforcement cages and structural columns to controlled site safety and accurate bar placement.",
+      "Dhyan Mandir at the Art of Living International Centre, Bangalore: heavy civil foundation, formwork, dense structural steel reinforcement and 67.5 m span structural steel works for the SSRPL project, from deep-excavation reinforcement cages and structural columns to controlled site safety and accurate bar placement.",
     imageUrl: "/images/portfolio/dhyan-mandir-art-of-living.webp",
     galleryUrls: [
       "/images/portfolio/dhyan-mandir-art-of-living.webp",
