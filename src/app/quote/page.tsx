@@ -10,6 +10,8 @@ import {
   Lock,
 } from "lucide-react";
 import { QuoteForm } from "@/components/forms/QuoteForm";
+import { redirect } from "next/navigation";
+import { SHOW_QUOTE } from "@/lib/features";
 
 export const metadata: Metadata = {
   title: "Request a Quote & Project Tender | Paanayil Heavy Engineering Projects Pvt. Ltd.",
@@ -22,6 +24,8 @@ interface QuotePageProps {
 }
 
 export default async function QuotePage({ searchParams }: QuotePageProps) {
+  if (!SHOW_QUOTE) redirect("/contact");
+
   const { service } = await searchParams;
 
   return (

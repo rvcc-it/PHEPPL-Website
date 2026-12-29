@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { PhepplLogo } from "@/components/ui/PhepplLogo";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
+import { SHOW_QUOTE } from "@/lib/features";
 
 const navLinks = [
   { name: "Home", href: "/" },
@@ -204,13 +205,15 @@ export function Navbar() {
           {/* CTA Button & Mobile Trigger */}
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <ThemeToggle />
-            <Link
-              href="/quote"
-              className="relative inline-flex items-center justify-center gap-2 whitespace-nowrap px-4 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-white bg-[#20A84A] hover:bg-[#19873b] transition-all rounded-md shadow-lg shadow-[#20A84A]/20 hover:shadow-[#20A84A]/40 active:scale-95"
-            >
-              <span>Get A Quote</span>
-              <ArrowRight className="w-4 h-4 hidden sm:inline-block" />
-            </Link>
+            {SHOW_QUOTE && (
+              <Link
+                href="/quote"
+                className="relative inline-flex items-center justify-center gap-2 whitespace-nowrap px-4 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-bold uppercase tracking-wider text-white bg-[#20A84A] hover:bg-[#19873b] transition-all rounded-md shadow-lg shadow-[#20A84A]/20 hover:shadow-[#20A84A]/40 active:scale-95"
+              >
+                <span>Get A Quote</span>
+                <ArrowRight className="w-4 h-4 hidden sm:inline-block" />
+              </Link>
+            )}
 
             {/* Mobile Hamburger Toggle */}
             <button
@@ -295,13 +298,15 @@ export function Navbar() {
 
             {/* Bottom Contact & Quick Details */}
             <div className="pt-6 border-t border-line space-y-4">
-              <Link
-                href="/quote"
-                className="w-full flex items-center justify-center gap-2 py-3 px-4 text-sm font-bold uppercase tracking-wider text-white bg-[#20A84A] hover:bg-[#19873b] rounded-lg shadow-lg text-center"
-              >
-                <span>Request Project Quote</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
+              {SHOW_QUOTE && (
+                <Link
+                  href="/quote"
+                  className="w-full flex items-center justify-center gap-2 py-3 px-4 text-sm font-bold uppercase tracking-wider text-white bg-[#20A84A] hover:bg-[#19873b] rounded-lg shadow-lg text-center"
+                >
+                  <span>Request Project Quote</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              )}
 
               <div className="space-y-2 text-xs text-muted">
                 <div className="flex items-center gap-2">

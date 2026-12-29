@@ -12,6 +12,7 @@ import {
   Zap,
 } from "lucide-react";
 import { getServices } from "@/sanity/lib/data";
+import { SHOW_QUOTE } from "@/lib/features";
 
 export const metadata: Metadata = {
   title: "Engineering Services | Paanayil Heavy Engineering Projects Pvt. Ltd.",
@@ -145,12 +146,14 @@ export default async function ServicesPage() {
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
 
-                    <Link
-                      href={`/quote?service=${encodeURIComponent(service.title)}`}
-                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-surface hover:bg-surface text-body hover:text-heading text-xs font-bold uppercase tracking-wider border border-line transition-all"
-                    >
-                      <span>Request Service Tender</span>
-                    </Link>
+                    {SHOW_QUOTE && (
+                      <Link
+                        href={`/quote?service=${encodeURIComponent(service.title)}`}
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-surface hover:bg-surface text-body hover:text-heading text-xs font-bold uppercase tracking-wider border border-line transition-all"
+                      >
+                        <span>Request Service Tender</span>
+                      </Link>
+                    )}
                   </div>
                 </div>
               </div>
@@ -161,25 +164,27 @@ export default async function ServicesPage() {
       </section>
 
       {/* Bottom CTA Banner */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="rounded-2xl bg-gradient-to-r from-panel via-page to-panel border border-[#20A84A]/30 p-8 sm:p-12 text-center space-y-6">
-          <h3 className="text-2xl sm:text-3xl font-black font-heading text-heading uppercase">
-            Need a Customized Engineering Execution Strategy?
-          </h3>
-          <p className="text-sm sm:text-base text-body max-w-2xl mx-auto">
-            Our estimation and technical design teams are ready to analyze your drawings, calculate tonnages, and prepare formal tender submissions.
-          </p>
-          <div>
-            <Link
-              href="/quote"
-              className="inline-flex items-center gap-2 px-8 py-3.5 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-lg shadow-[#20A84A]/30 active:scale-95"
-            >
-              <span>Submit RFQ / Drawings for Review</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+      {SHOW_QUOTE && (
+        <section className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="rounded-2xl bg-gradient-to-r from-panel via-page to-panel border border-[#20A84A]/30 p-8 sm:p-12 text-center space-y-6">
+            <h3 className="text-2xl sm:text-3xl font-black font-heading text-heading uppercase">
+              Need a Customized Engineering Execution Strategy?
+            </h3>
+            <p className="text-sm sm:text-base text-body max-w-2xl mx-auto">
+              Our estimation and technical design teams are ready to analyze your drawings, calculate tonnages, and prepare formal tender submissions.
+            </p>
+            <div>
+              <Link
+                href="/quote"
+                className="inline-flex items-center gap-2 px-8 py-3.5 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-lg shadow-[#20A84A]/30 active:scale-95"
+              >
+                <span>Submit RFQ / Drawings for Review</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
     </div>
   );
 }

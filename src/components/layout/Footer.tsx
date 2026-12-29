@@ -11,6 +11,7 @@ import {
   Globe2,
 } from "lucide-react";
 import { PhepplLogo } from "@/components/ui/PhepplLogo";
+import { SHOW_QUOTE } from "@/lib/features";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -172,11 +173,13 @@ export function Footer() {
                   Careers & Openings
                 </Link>
               </li>
-              <li>
-                <Link href="/quote" className="hover:text-[#20A84A] transition-colors">
-                  Request a Quote
-                </Link>
-              </li>
+              {SHOW_QUOTE && (
+                <li>
+                  <Link href="/quote" className="hover:text-[#20A84A] transition-colors">
+                    Request a Quote
+                  </Link>
+                </li>
+              )}
               <li>
                 <Link href="/contact" className="hover:text-[#20A84A] transition-colors">
                   Contact & Locations

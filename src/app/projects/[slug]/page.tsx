@@ -15,6 +15,7 @@ import {
   FileText,
 } from "lucide-react";
 import { getProjectBySlug, getAllProjects } from "@/sanity/lib/data";
+import { SHOW_QUOTE } from "@/lib/features";
 
 interface ProjectDetailPageProps {
   params: Promise<{ slug: string }>;
@@ -239,13 +240,15 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
               </div>
 
               <div className="pt-4 border-t border-line">
-                <Link
-                  href={`/quote?service=${encodeURIComponent(project.category)}`}
-                  className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-lg active:scale-95"
-                >
-                  <span>Request Similar Project Quote</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
+                {SHOW_QUOTE && (
+                  <Link
+                    href={`/quote?service=${encodeURIComponent(project.category)}`}
+                    className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-lg active:scale-95"
+                  >
+                    <span>Request Similar Project Quote</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                )}
               </div>
             </div>
 

@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { getSiteSettings } from "@/sanity/lib/data";
+import { SHOW_QUOTE } from "@/lib/features";
 
 export const metadata: Metadata = {
   title: "Contact Us & Global Offices | Paanayil Heavy Engineering Projects Pvt. Ltd.",
@@ -149,23 +150,25 @@ export default async function ContactPage() {
             </div>
 
             {/* Direct Tender Route Banner */}
-            <div className="p-6 rounded-2xl bg-gradient-to-r from-panel to-page border border-[#20A84A]/30 space-y-3">
-              <h4 className="text-base font-bold text-heading uppercase">
-                Looking for a Formal Project Quote?
-              </h4>
-              <p className="text-xs text-body leading-relaxed">
-                Use our dedicated RFQ portal to transmit drawings, structural BOQ, and schedule specifications directly to technical estimation.
-              </p>
-              <div className="pt-1">
-                <Link
-                  href="/quote"
-                  className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#20A84A] hover:underline"
-                >
-                  <span>Go to Project Quote Portal</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
+            {SHOW_QUOTE && (
+              <div className="p-6 rounded-2xl bg-gradient-to-r from-panel to-page border border-[#20A84A]/30 space-y-3">
+                <h4 className="text-base font-bold text-heading uppercase">
+                  Looking for a Formal Project Quote?
+                </h4>
+                <p className="text-xs text-body leading-relaxed">
+                  Use our dedicated RFQ portal to transmit drawings, structural BOQ, and schedule specifications directly to technical estimation.
+                </p>
+                <div className="pt-1">
+                  <Link
+                    href="/quote"
+                    className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#20A84A] hover:underline"
+                  >
+                    <span>Go to Project Quote Portal</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
-            </div>
+            )}
           </div>
 
           {/* Right Column: Contact Inquiry Form (7 cols) */}

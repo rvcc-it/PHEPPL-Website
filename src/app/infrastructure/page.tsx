@@ -13,6 +13,7 @@ import {
   Gauge,
 } from "lucide-react";
 import { getInfrastructure } from "@/sanity/lib/data";
+import { SHOW_QUOTE } from "@/lib/features";
 
 export const metadata: Metadata = {
   title: "Infrastructure & Fleet | Paanayil Heavy Engineering Projects Pvt. Ltd.",
@@ -146,13 +147,15 @@ export default async function InfrastructurePage() {
             In addition to stationary fabrication yards, PHEPPL operates certified mobile crane fleets and heavy haulage partnerships across industrial transport corridors throughout Southern India and Saudi Arabia.
           </p>
           <div className="pt-2">
-            <Link
-              href="/quote"
-              className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-lg active:scale-95"
-            >
-              <span>Inquire About Fabrication Capacity</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            {SHOW_QUOTE && (
+              <Link
+                href="/quote"
+                className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-lg active:scale-95"
+              >
+                <span>Inquire About Fabrication Capacity</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            )}
           </div>
         </div>
       </section>

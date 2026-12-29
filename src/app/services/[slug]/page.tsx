@@ -14,6 +14,7 @@ import {
   FileCheck,
 } from "lucide-react";
 import { getServiceBySlug, getServices } from "@/sanity/lib/data";
+import { SHOW_QUOTE } from "@/lib/features";
 
 interface ServiceDetailPageProps {
   params: Promise<{ slug: string }>;
@@ -175,43 +176,44 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
 
           {/* Right Column: Sidebar Tender Enquiry & Navigation (4 cols) */}
           <div className="lg:col-span-4 space-y-8">
-            {/* RFQ Card */}
-            <div className="p-6 rounded-2xl bg-panel border border-[#20A84A]/40 shadow-2xl space-y-5">
-              <div className="space-y-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#20A84A]">
-                  TENDER & QUOTATION
-                </span>
-                <h3 className="text-xl font-bold font-heading text-heading">
-                  Request a Tender for this Service
-                </h3>
-                <p className="text-xs text-body leading-relaxed">
-                  Have project drawings, BOQ, or structural requirements? Transmit your documents to our engineering estimation team.
-                </p>
-              </div>
+            {SHOW_QUOTE && (
+              <div className="p-6 rounded-2xl bg-panel border border-[#20A84A]/40 shadow-2xl space-y-5">
+                <div className="space-y-2">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#20A84A]">
+                    TENDER & QUOTATION
+                  </span>
+                  <h3 className="text-xl font-bold font-heading text-heading">
+                    Request a Tender for this Service
+                  </h3>
+                  <p className="text-xs text-body leading-relaxed">
+                    Have project drawings, BOQ, or structural requirements? Transmit your documents to our engineering estimation team.
+                  </p>
+                </div>
 
-              <div className="space-y-3 pt-2 border-t border-line text-xs text-body">
-                <div className="flex items-center gap-2">
-                  <ShieldCheck className="w-4 h-4 text-[#20A84A]" />
-                  <span>ISO 9001:2015 Quality Verified</span>
+                <div className="space-y-3 pt-2 border-t border-line text-xs text-body">
+                  <div className="flex items-center gap-2">
+                    <ShieldCheck className="w-4 h-4 text-[#20A84A]" />
+                    <span>ISO 9001:2015 Quality Verified</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Clock className="w-4 h-4 text-[#20A84A]" />
+                    <span>24-Hour Technical Estimation Response</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <FileCheck className="w-4 h-4 text-[#20A84A]" />
+                    <span>NDA Confidentiality Guaranteed</span>
+                  </div>
                 </div>
-                <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-[#20A84A]" />
-                  <span>24-Hour Technical Estimation Response</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <FileCheck className="w-4 h-4 text-[#20A84A]" />
-                  <span>NDA Confidentiality Guaranteed</span>
-                </div>
-              </div>
 
-              <Link
-                href={`/quote?service=${encodeURIComponent(service.title)}`}
-                className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-lg active:scale-95"
-              >
-                <span>Request Project Quote</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
+                <Link
+                  href={`/quote?service=${encodeURIComponent(service.title)}`}
+                  className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-lg active:scale-95"
+                >
+                  <span>Request Project Quote</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
+            )}
 
             {/* Other Services Navigation List */}
             <div className="p-6 rounded-2xl bg-surface border border-line space-y-4">

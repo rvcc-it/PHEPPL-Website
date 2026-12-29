@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, PhoneCall, Mail } from "lucide-react";
+import { SHOW_QUOTE } from "@/lib/features";
 
 export function CtaSection() {
   return (
@@ -37,13 +38,15 @@ export function CtaSection() {
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-          <Link
-            href="/quote"
-            className="inline-flex items-center justify-center gap-3 px-9 py-4 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-sm uppercase tracking-wider rounded-md transition-all shadow-xl shadow-[#20A84A]/30 hover:shadow-[#20A84A]/50 active:scale-95 group"
-          >
-            <span>Request A Quote</span>
-            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-          </Link>
+          {SHOW_QUOTE && (
+            <Link
+              href="/quote"
+              className="inline-flex items-center justify-center gap-3 px-9 py-4 bg-[#20A84A] hover:bg-[#19873b] text-white font-bold text-sm uppercase tracking-wider rounded-md transition-all shadow-xl shadow-[#20A84A]/30 hover:shadow-[#20A84A]/50 active:scale-95 group"
+            >
+              <span>Request A Quote</span>
+              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+            </Link>
+          )}
 
           <Link
             href="/contact"
